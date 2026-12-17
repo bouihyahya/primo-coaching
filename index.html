@@ -123,7 +123,7 @@ header .btn{min-height:44px;padding:0 18px}
 .plan.pick{background:#0b0c0d;color:var(--ink);box-shadow:10px 10px 0 #d9d9d6}
 .plan .tag{align-self:flex-start;background:var(--red);color:#0b0c0d;font-weight:700;font-size:14px;padding:3px 12px;border-radius:3px;margin-bottom:12px}
 .plan .amt{font:400 58px Anton,Impact,sans-serif;line-height:1;margin:6px 0 4px}
-.plan .amt small{font:600 17px Barlow,sans-serif;opacity:.75}
+.plan .amt small{font:600 17px Barlow,sans-serif;opacity:.75;display:inline-block;white-space:nowrap}
 .plan>p{opacity:.8}
 .plan ul{list-style:none;padding:0;margin:14px 0 24px;flex:1}
 .plan li{padding:8px 0;border-top:1px solid #0b0c0d22}
@@ -247,7 +247,7 @@ bdi{unicode-bidi:isolate}
 <section class="band about" id="coach">
   <div class="wrap">
     <div>
-      <h2 data-t="h2c">Rayan Abariyahe, dit Primo</h2>
+      <h2 data-t="h2c">Rayan Abariah, dit Primo</h2>
       <p class="lead" data-t="lc">Mon travail : vous faire progresser en sécurité, avec une technique propre et un programme que vous pouvez vraiment tenir.</p>
       <p data-t="pc">En séance, je suis à côté de vous : placement, rythme, charges, respiration. Entre les séances, je suis vos résultats et j'ajuste le programme. Que vous débutiez ou que vous ayez déjà des années de salle, on part de votre niveau réel.</p>
       <div class="vals">
@@ -265,7 +265,7 @@ bdi{unicode-bidi:isolate}
     <h2 data-t="h2d">Formules et tarifs</h2>
     <p class="lead" data-t="ld">Choisissez votre rythme. Toutes les formules commencent par une séance bilan.</p>
     <div class="plans" id="plans"></div>
-    <p class="note" data-t="nd">Tarifs donnés à titre d'exemple, à remplacer par les vôtres.</p>
+    <p class="note" data-t="nd">Prix en dirhams marocains (DH).</p>
   </div>
 </section>
 
@@ -353,11 +353,11 @@ const AR = {
   fa1:'تدريب فردي', fb2:'القاعة <em>+</em> عن بُعد', fa2:'طريقتان للتدرب', fb3:'كل أسبوع', fa3:'متابعة وتعديلات',
   h2a:'ما هو هدفك؟', la:'البرنامج ينطلق من هدفك. إليك الأهداف الأربعة الأكثر شيوعًا، وما نعمل عليه في كل منها.',
   h2b:'منهجية بسيطة: تقييم، خطة، تنفيذ، متابعة', lb:'لا شيء يُترك للصدفة. تعرف دائمًا ماذا تفعل، وكيف تفعله، ولماذا.',
-  h2c:'<bdi>Rayan Abariyahe</bdi> المعروف بـ «بريمو»',
+  h2c:'<bdi>Rayan Abariah</bdi> المعروف بـ «بريمو»',
   lc:'عملي هو أن أجعلك تتقدم بأمان، بتقنية سليمة وبرنامج تستطيع الالتزام به فعلًا.',
   pc:'خلال الحصة أكون بجانبك: الوضعية، الإيقاع، الأوزان، التنفس. وبين الحصص أتابع نتائجك وأعدّل البرنامج. سواء كنت مبتدئًا أو لديك سنوات من التمرين، ننطلق من مستواك الحقيقي.',
   v1:'التقنية أولًا', v1d:'حركة سليمة قبل وزن ثقيل.', v2:'الصرامة', v2d:'نسعى إلى التقدم، لا إلى الراحة.', v3:'متابعة حقيقية', v3d:'أرقامك تُسجَّل وتُحلَّل.',
-  h2d:'الباقات والأسعار', ld:'اختر الإيقاع الذي يناسبك. كل الباقات تبدأ بحصة تقييم.', nd:'الأسعار مذكورة كمثال، يجب استبدالها بأسعارك.',
+  h2d:'الباقات والأسعار', ld:'اختر الإيقاع الذي يناسبك. كل الباقات تبدأ بحصة تقييم.', nd:'الأسعار بالدرهم المغربي.',
   h2e:'الأسئلة الشائعة', le:'لديك سؤال آخر؟ اطرحه خلال حصة التقييم.',
   h2f:'احجز حصة التقييم', lf:'نراجع معًا مستواك وأهدافك وأوقات فراغك، ثم نختار الباقة المناسبة لك.',
   i1:'إنستغرام', i2:'الهاتف', wa:'واتساب', call:'اتصل', i3:'أوقات العمل', i3v:'من الاثنين إلى السبت، من 8:00 إلى 20:00', i4:'المكان', i4v:'قاعة TITAN، الرباط، أو عن بُعد من أي مكان',
@@ -394,9 +394,9 @@ const DATA = {
       ['Séances coachées','Technique, charges et intensité corrigées en direct, en salle ou en visio.','Toute la durée du suivi'],
       ['Suivi et ajustements','Point chaque semaine sur vos chiffres et vos sensations, et le programme évolue.','Chaque semaine']],
     plans:[
-      ['Séance individuelle','50 €','la séance',"Pour un coup de pouce technique ou s'entraîner à la carte.",["1 séance coachée d'une heure",'Correction technique','Sans engagement'],0],
-      ['Pack 10 séances','450 €','10 séances','La formule la plus complète pour transformer votre physique.',['10 séances coachées en salle','Programme sur mesure','Suivi chaque semaine','Conseils nutrition'],1],
-      ['Coaching en ligne','120 €','par mois','Pour vous entraîner seul, avec un coach qui suit tout à distance.',['Programme mis à jour chaque mois',"Analyse de vos vidéos d'exercices",'Point chaque semaine par message'],0]],
+      ['Séance individuelle','200 DH','la séance',"Pour un coup de pouce technique ou s'entraîner à la carte.",["1 séance coachée d'une heure",'Correction technique','Sans engagement'],0],
+      ['Pack 10 séances','2 500 DH','10 séances','La formule la plus complète pour transformer votre physique.',['10 séances coachées en salle','Accès à la salle TITAN inclus','Programme sur mesure','Suivi chaque semaine','Conseils nutrition'],1],
+      ['Coaching en ligne','1 200 DH','par mois','Pour vous entraîner seul, avec un coach qui suit tout à distance.',['Programme mis à jour chaque mois',"Analyse de vos vidéos d'exercices",'Point chaque semaine par message'],0]],
     qs:[
       ['Je débute complètement, est-ce pour moi ?','Oui. Le programme part de votre niveau réel. On commence par apprendre les mouvements de base correctement, puis on augmente progressivement.'],
       ['Où ont lieu les séances ?',"Les séances en salle ont lieu à la salle TITAN, à Rabat. Pour le coaching en ligne, le programme s'adapte à votre matériel, même à la maison."],
@@ -417,9 +417,9 @@ const DATA = {
       ['حصص بإشراف المدرب','تصحيح التقنية والأوزان والشدة مباشرة، في القاعة أو عبر الفيديو.','طوال مدة المتابعة'],
       ['المتابعة والتعديل','مراجعة أسبوعية لأرقامك وإحساسك، والبرنامج يتطور معك.','كل أسبوع']],
     plans:[
-      ['حصة فردية','50 €','للحصة','لدفعة تقنية أو للتدرب حسب رغبتك.',['حصة واحدة مدتها ساعة مع المدرب','تصحيح التقنية','دون التزام'],0],
-      ['باقة 10 حصص','450 €','10 حصص','الباقة الأكثر شمولًا لتغيير جسمك.',['10 حصص في القاعة مع المدرب','برنامج مصمم لك','متابعة أسبوعية','نصائح غذائية'],1],
-      ['التدريب عن بُعد','120 €','شهريًا','لتتدرب وحدك، مع مدرب يتابع كل شيء عن بُعد.',['برنامج يُحدَّث كل شهر','تحليل فيديوهات تمارينك','مراجعة أسبوعية عبر الرسائل'],0]],
+      ['حصة فردية','200 درهم','للحصة','لدفعة تقنية أو للتدرب حسب رغبتك.',['حصة واحدة مدتها ساعة مع المدرب','تصحيح التقنية','دون التزام'],0],
+      ['باقة 10 حصص','2500 درهم','10 حصص','الباقة الأكثر شمولًا لتغيير جسمك.',['10 حصص في القاعة مع المدرب','الدخول إلى قاعة TITAN مشمول','برنامج مصمم لك','متابعة أسبوعية','نصائح غذائية'],1],
+      ['التدريب عن بُعد','1200 درهم','شهريًا','لتتدرب وحدك، مع مدرب يتابع كل شيء عن بُعد.',['برنامج يُحدَّث كل شهر','تحليل فيديوهات تمارينك','مراجعة أسبوعية عبر الرسائل'],0]],
     qs:[
       ['أنا مبتدئ تمامًا، هل هذا مناسب لي؟','نعم. البرنامج ينطلق من مستواك الحقيقي. نبدأ بتعلم الحركات الأساسية بشكل صحيح، ثم نزيد الصعوبة تدريجيًا.'],
       ['أين تُقام الحصص؟','تُقام الحصص في قاعة TITAN بالرباط. أما في التدريب عن بُعد، فيتكيف البرنامج مع المعدات المتوفرة لديك، حتى في المنزل.'],
